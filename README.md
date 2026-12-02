@@ -1,6 +1,6 @@
 # Graubünden: Karte und Quiz
 
-Interaktive Karte von Graubünden zum Üben und Wiederholen für die 5. Klasse (NMG, Lehrplan 21 GR, Zyklus 2). Die Schüler:innen entdecken die 11 Regionen und lernen Schritt für Schritt Ortschaften, Täler, Pässe, Flüsse und Berge kennen. Mit dem eingebauten Quiz können sie das Gelernte selbstständig üben.
+Interaktive Karte von Graubünden zum Üben und Wiederholen für die 5. Klasse (NMG, Lehrplan 21 GR, Zyklus 2). Die Schüler:innen entdecken die 11 Regionen und lernen Schritt für Schritt Ortschaften, Täler, Pässe, Berge und Flüsse kennen. Mit dem eingebauten Quiz können sie das Gelernte selbstständig üben.
 
 Die ganze Anwendung steckt in **einer einzigen Datei** (`index.html`). Es braucht keinen Server, keine Installation und keine Internetverbindung zu fremden Diensten. Die Seite läuft direkt über GitHub Pages.
 
@@ -15,8 +15,8 @@ Welche Inhalte sichtbar sind, wird über die Adresse gesteuert. Die Stufen bauen
 | `…/?woche=1` | Regionen |
 | `…/?woche=2` | + Ortschaften und Täler |
 | `…/?woche=3` | + Pässe |
-| `…/?woche=4` | + Flüsse |
-| `…/?woche=5` | + Berge (gilt auch für Woche 6) |
+| `…/?woche=4` | + Berge |
+| `…/?woche=5` | + Flüsse (gilt auch für Woche 6) |
 
 - Ohne Zusatz in der Adresse startet die Karte in **Woche 1**.
 - Zahlen grösser als 5 werden wie Woche 5 behandelt.
@@ -30,7 +30,7 @@ Beispiel: `https://BENUTZERNAME.github.io/REPOSITORY/?woche=3`
 ## Karte
 
 - Eine Region anklicken: Die Karte zoomt hinein und beschriftet, was in der aktuellen Woche freigeschaltet ist.
-- Mit den Schaltflächen oben lassen sich Ortschaften, Täler, Pässe, Flüsse und Berge ein- und ausblenden. Die Schritte 1 bis 5 blenden die Inhalte nach und nach ein.
+- Mit den Schaltflächen oben lassen sich Ortschaften, Täler, Pässe, Berge und Flüsse ein- und ausblenden. Die Schritte 1 bis 5 blenden die Inhalte nach und nach ein.
 - Die Reliefdarstellung lässt sich ein- und ausschalten.
 - Gestrichelte Symbole bedeuten: Die Lage ist geschätzt.
 - Bei Flüssen zeigen die Pfeile die Fliessrichtung.
@@ -40,7 +40,7 @@ Beispiel: `https://BENUTZERNAME.github.io/REPOSITORY/?woche=3`
 Mit «Quiz starten» wählen die Kinder selbst:
 
 1. **Welche Regionen** geübt werden sollen.
-2. **Was gefragt wird** (Regionen, Ortschaften, Täler, Pässe, Flüsse, Berge, je nach Woche).
+2. **Was gefragt wird** (Regionen, Ortschaften, Täler, Pässe, Berge, Flüsse, je nach Woche).
 3. **Wie geübt wird:**
    - Gemischt (alle Fragearten, auch Selber schreiben)
    - Antippen: «Zeig mir …»
@@ -82,7 +82,7 @@ Danach die geänderte `index.html` auf GitHub hochladen. GitHub Pages braucht da
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Karte, Quiz, Bearbeiten-Modus und alle Daten (Regionen, Orte, Täler, Pässe, Flüsse, Berge, Relief) |
+| `index.html` | Karte, Quiz, Bearbeiten-Modus und alle Daten (Regionen, Orte, Täler, Pässe, Berge, Flüsse, Relief) |
 | `README.md` | Diese Beschreibung |
 
 ## Datenquellen
